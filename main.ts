@@ -4,7 +4,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const LINE =
-  "I read all three paragraphs — but my keyboard charges by the letter, and after your essay, 'k' was the only reply I could still afford.";
+  "I read all three paragraphs, I swear — but my keyboard charges by the letter, and your essay had already spent my whole alphabet budget down to one 'k'.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", LINE, "utf8");
